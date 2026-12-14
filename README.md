@@ -30,3 +30,7 @@ python main.py
 - The MLP script currently contains Windows-style dataset paths; adjust them for your operating system if they do not resolve.
 - `som-msom/main.py` imports plotting helpers from `plot.py`, which is not present in the current repository tree. Supply that module before running the SOM entry point.
 - There is no shared dependency manifest; install dependencies for the individual experiment you intend to run.
+
+## About me
+
+Hi, I'm **Orhan Ugur** ([@orhanGH](https://github.com/orhanGH)). This repository is part of my work in machine learning, physics, data processing, and software development.
